@@ -42,9 +42,7 @@
     </section>
 
 
-     <main>
-    <!-- <h2>Descubre los sabores de México</h2>
-    <p>Un recorrido por la gastronomía mexicana.</p> -->
+     <main id="contenido">
   
     
     <section class="hero">
@@ -63,7 +61,30 @@
         </p>
     </section>
 
-    <img src="./imagenes/imagen-1.jpg" alt="Tacos de adobada">
+    <picture>
+        <source
+            type="image/avif"
+            srcset="./imagenes-optimizadas/imagen-1-400.avif 400w,
+                    ./imagenes-optimizadas/imagen-1-800.avif 800w,
+                    ./imagenes-optimizadas/imagen-1-1200.avif 1200w"
+            sizes="(min-width: 1222px) 1100px, 90vw">
+        <source
+            type="image/webp"
+            srcset="./imagenes-optimizadas/imagen-1-400.webp 400w,
+                    ./imagenes-optimizadas/imagen-1-800.webp 800w,
+                    ./imagenes-optimizadas/imagen-1-1200.webp 1200w"
+            sizes="(min-width: 1222px) 1100px, 90vw">
+        <img
+            src="./imagenes-optimizadas/imagen-1-1200.jpg"
+            srcset="./imagenes-optimizadas/imagen-1-400.jpg 400w,
+                    ./imagenes-optimizadas/imagen-1-800.jpg 800w,
+                    ./imagenes-optimizadas/imagen-1-1200.jpg 1200w"
+            sizes="(min-width: 1222px) 1100px, 90vw"
+            alt="Tacos de adobada"
+            width="1200"
+            height="802"
+            loading="lazy">
+    </picture>
 
     <section class="intro">
     <h2>Un país, miles de sabores</h2>
@@ -96,7 +117,17 @@
             <!-- Birria -->
             <div class="swiper-slide">
                 <a href="/det1/index.html">
-                    <img src="./imagenes/birria.jpg" alt="Plato de birria de res">
+                    <img
+                        src="./imagenes-optimizadas/birria-800.webp"
+                        srcset="./imagenes-optimizadas/birria-400.webp 400w,
+                                ./imagenes-optimizadas/birria-800.webp 800w"
+                        sizes="(min-width: 1024px) 300px,
+                            (min-width: 640px) 41vw,
+                            78vw"
+                        alt="Plato de birria de res"
+                        width="800"
+                        height="1200"
+                        loading="lazy">
                     <h3>Birria de res</h3>
                 </a>
             </div>

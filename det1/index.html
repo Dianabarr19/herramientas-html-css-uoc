@@ -24,11 +24,35 @@
                 </p>
             </header>
 
-            <img
-                class="detalle-imagen-principal"
-                src="../imagenes/birria-1.jpg"
-                alt="Birria de res servida con consomé"
-            >
+            <picture>
+                <source
+                    media="(min-width: 768px)"
+                    type="image/avif"
+                    srcset="../imagenes-optimizadas/birria-1-escritorio.avif">
+                <source
+                    media="(min-width: 768px)"
+                    type="image/webp"
+                    srcset="../imagenes-optimizadas/birria-1-escritorio.webp">
+                <source
+                    media="(min-width: 768px)"
+                    srcset="../imagenes-optimizadas/birria-1-escritorio.jpg">
+
+                <source
+                    type="image/avif"
+                    srcset="../imagenes-optimizadas/birria-1-movil.avif">
+                <source
+                    type="image/webp"
+                    srcset="../imagenes-optimizadas/birria-1-movil.webp">
+
+                <img
+                    class="detalle-imagen-principal"
+                    src="../imagenes-optimizadas/birria-1-movil.jpg"
+                    alt="Birria de res servida con consomé"
+                    width="800"
+                    height="1000"
+                    fetchpriority="high"
+                >
+            </picture>
 
             <section class="detalle-historia">
                 <h2>Historia y origen</h2>

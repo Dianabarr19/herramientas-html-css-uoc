@@ -556,10 +556,17 @@ img {
 
 .detalle-imagen-principal {
     width: 100%;
-    max-height: 480px;
+    height: auto;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
     border-radius: 12px;
 }
+
+    @media (min-width: 768px) {
+        .detalle-imagen-principal {
+            aspect-ratio: 5 / 2;
+        }
+    }
 
 .detalle-historia,
 .detalle-galeria,
