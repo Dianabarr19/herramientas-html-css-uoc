@@ -99,7 +99,7 @@
                     ./imagenes-optimizadas/imagen-1-800.webp 800w,
                     ./imagenes-optimizadas/imagen-1-1200.webp 1200w"
             sizes="(min-width: 1222px) 1100px, 90vw">
-        <img
+        <img class="foto-picos"
             src="./imagenes-optimizadas/imagen-1-1200.jpg"
             srcset="./imagenes-optimizadas/imagen-1-400.jpg 400w,
                     ./imagenes-optimizadas/imagen-1-800.jpg 800w,
@@ -130,6 +130,38 @@
         Porque detrás de cada receta hay una historia que vale la pena conocer.
     </p>
 </section>
+
+    <div class="papel-picado" aria-hidden="true">
+        <svg viewBox="0 0 800 115" focusable="false">
+            <defs>
+
+                <g id="forma-banderin">
+                    <path fill-rule="evenodd" d="
+                        M0 0 H60 V64 L50 74 L40 64 L30 74 L20 64 L10 74 L0 64 Z
+                        M30 22 L40 36 L30 50 L20 36 Z
+                        M30 29 L34 36 L30 43 L26 36 Z
+                        M12 14 L16 18 L12 22 L8 18 Z
+                        M48 14 L52 18 L48 22 L44 18 Z
+                        M12 50 L16 54 L12 58 L8 54 Z
+                        M48 50 L52 54 L48 58 L44 54 Z"/>
+
+                    <rect width="60" height="7" fill="rgba(0,0,0,0.18)"/>
+                </g>
+            </defs>
+
+            <path class="hilo" d="M0 14 Q400 40 800 14"/>
+
+            <!-- Banderines -->
+            <g transform="translate(45 18)"><g class="banderin papel-1"><use href="#forma-banderin"/></g></g>
+            <g transform="translate(138 22)"><g class="banderin papel-2"><use href="#forma-banderin"/></g></g>
+            <g transform="translate(231 25)"><g class="banderin papel-3"><use href="#forma-banderin"/></g></g>
+            <g transform="translate(324 27)"><g class="banderin papel-4"><use href="#forma-banderin"/></g></g>
+            <g transform="translate(417 27)"><g class="banderin papel-1"><use href="#forma-banderin"/></g></g>
+            <g transform="translate(510 25)"><g class="banderin papel-2"><use href="#forma-banderin"/></g></g>
+            <g transform="translate(603 22)"><g class="banderin papel-3"><use href="#forma-banderin"/></g></g>
+            <g transform="translate(696 18)"><g class="banderin papel-4"><use href="#forma-banderin"/></g></g>
+        </svg>
+    </div>
 
     <section class="platillos-destacados" aria-labelledby="titulo-platillos">
     <h2 id="titulo-platillos">Platillos que cuentan historias</h2>
@@ -189,14 +221,14 @@
                 <h3>Chile en Nogada</h3>
             </div>
 
-            <!-- Cóctel de camarón -->
+            <!-- Coctel de camarón -->
             <div class="swiper-slide">
                 <picture>
-                    <source type="image/avif" srcset="./imagenes-optimizadas/cóctel-de-camaron-400.avif 400w, ./imagenes-optimizadas/cóctel-de-camaron-800.avif 800w" sizes="(min-width: 1024px) 300px, (min-width: 640px) 41vw, 78vw">
-                    <source type="image/webp" srcset="./imagenes-optimizadas/cóctel-de-camaron-400.webp 400w, ./imagenes-optimizadas/cóctel-de-camaron-800.webp 800w" sizes="(min-width: 1024px) 300px, (min-width: 640px) 41vw, 78vw">
-                    <img src="./imagenes-optimizadas/cóctel-de-camaron-800.jpg" srcset="./imagenes-optimizadas/cóctel-de-camaron-400.jpg 400w, ./imagenes-optimizadas/cóctel-de-camaron-800.jpg 800w" sizes="(min-width: 1024px) 300px, (min-width: 640px) 41vw, 78vw" alt="Cóctel de camarón" width="800" height="800" loading="lazy">
+                    <source type="image/avif" srcset="./imagenes-optimizadas/coctel-de-camaron-400.avif 400w, ./imagenes-optimizadas/coctel-de-camaron-800.avif 800w" sizes="(min-width: 1024px) 300px, (min-width: 640px) 41vw, 78vw">
+                    <source type="image/webp" srcset="./imagenes-optimizadas/coctel-de-camaron-400.webp 400w, ./imagenes-optimizadas/coctel-de-camaron-800.webp 800w" sizes="(min-width: 1024px) 300px, (min-width: 640px) 41vw, 78vw">
+                    <img src="./imagenes-optimizadas/coctel-de-camaron-800.jpg" srcset="./imagenes-optimizadas/coctel-de-camaron-400.jpg 400w, ./imagenes-optimizadas/coctel-de-camaron-800.jpg 800w" sizes="(min-width: 1024px) 300px, (min-width: 640px) 41vw, 78vw" alt="Coctel de camarón" width="800" height="800" loading="lazy">
                 </picture>
-                <h3>Cóctel de camarón</h3>
+                <h3>Coctel de camarón</h3>
             </div>
 
             <!-- Tacos -->

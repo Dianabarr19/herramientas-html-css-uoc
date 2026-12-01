@@ -771,6 +771,181 @@ img {
     border: none;
 }
 
+/* ========== SVG DECORATIVO: PAPEL PICADO ========== */
+
+.papel-picado {
+    /* PALETA A: festiva (rosa mexicano, turquesa, naranja y amarillo) */
+    --papel-1: #E4457F;
+    --papel-2: #1BA9A0;
+    --papel-3: #F28A1F;
+    --papel-4: #F4C430;
+
+    /* PALETA B: talavera (azul, amarillo, rojo y verde).
+       Para usarla, borra las cuatro líneas de la paleta A y quita los comentarios de estas:
+    --papel-1: #2B5FAE;
+    --papel-2: #F2C230;
+    --papel-3: #D8453B;
+    --papel-4: #3A9D6B;
+    */
+
+    margin: 40px 0 10px;
+}
+
+.papel-picado svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.papel-picado .hilo {
+    fill: none;
+    stroke: var(--color-principal);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+}
+
+.papel-1 { fill: var(--papel-1); }
+.papel-2 { fill: var(--papel-2); }
+.papel-3 { fill: var(--papel-3); }
+.papel-4 { fill: var(--papel-4); }
+
+/* Animación: cada banderín se mece desde su punto de sujeción (arriba) */
+.banderin {
+    transform-box: fill-box;
+    transform-origin: 50% 0;
+    animation: mecer 3.2s ease-in-out infinite alternate;
+}
+
+/* Desfases para que no se muevan todos a la vez */
+.papel-picado g:nth-of-type(2n) .banderin {
+    animation-delay: -1.1s;
+}
+
+.papel-picado g:nth-of-type(3n) .banderin {
+    animation-delay: -2.2s;
+    animation-duration: 3.8s;
+}
+
+@keyframes mecer {
+    from {
+        transform: rotate(-6deg);
+    }
+    to {
+        transform: rotate(6deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .banderin {
+        animation: none;
+    }
+}
+
+.foto-picos {
+    clip-path: polygon(
+        0 0, 100% 0, 100% 90%,
+        95% 100%, 90% 90%, 85% 100%, 80% 90%, 75% 100%,
+        70% 90%, 65% 100%, 60% 90%, 55% 100%, 50% 90%,
+        45% 100%, 40% 90%, 35% 100%, 30% 90%, 25% 100%,
+        20% 90%, 15% 100%, 10% 90%, 5% 100%, 0 90%
+    );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .foto-picos {
+        transition: clip-path 0.45s ease;
+    }
+
+    .foto-picos:hover {
+        clip-path: polygon(
+            0 0, 100% 0, 100% 84%,
+            95% 100%, 90% 84%, 85% 100%, 80% 84%, 75% 100%,
+            70% 84%, 65% 100%, 60% 84%, 55% 100%, 50% 84%,
+            45% 100%, 40% 84%, 35% 100%, 30% 84%, 25% 100%,
+            20% 84%, 15% 100%, 10% 84%, 5% 100%, 0 84%
+        );
+    }
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .swiper-slide img {
+        transition: transform 0.4s ease;
+    }
+
+    .swiper-slide h3 {
+        transition: color 0.25s ease;
+    }
+
+    .swiper-slide:hover img,
+    .swiper-slide a:focus-visible img {
+        transform: scale(1.06);
+    }
+
+    .swiper-slide:hover h3,
+    .swiper-slide a:focus-visible h3 {
+        color: var(--color-secundario);
+    }
+
+    nav a {
+        position: relative;
+        display: inline-block;
+    }
+
+    nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        width: 100%;
+        height: 2px;
+        background: currentColor;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease;
+    }
+
+    nav a:hover::after,
+    nav a:focus-visible::after {
+        transform: scaleX(1);
+    }
+
+    .hero-boton {
+        transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .hero-boton:hover,
+    .hero-boton:focus-visible {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .carrusel-contenedor .swiper-button-prev,
+    .carrusel-contenedor .swiper-button-next {
+        transition: background-color 0.25s ease;
+    }
+
+    @keyframes aparecer-subiendo {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: none;
+        }
+    }
+
+    .hero-contenido > * {
+        animation: aparecer-subiendo 0.7s ease-out both;
+    }
+
+    .hero-contenido > :nth-child(2) { animation-delay: 0.15s; }
+    .hero-contenido > :nth-child(3) { animation-delay: 0.3s; }
+    .hero-contenido > :nth-child(4) { animation-delay: 0.45s; }
+}
+
 /* DESKTOP */
 @media (min-width: 1024px) {
     .detalle-platillo .carrusel-contenedor {

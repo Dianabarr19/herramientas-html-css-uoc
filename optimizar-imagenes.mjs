@@ -50,7 +50,7 @@ for (const archivo of archivos) {
   for (const ancho of anchos) {
     for (const formato of formatos) {
       const destino = `${carpetaNueva}/${nombre}-${ancho}.${formato}`;
-      const peso = await guardar(rutaOriginal, destino, formato);
+      const peso = await guardar(rutaOriginal, destino, formato, ancho);
 
       if (formato === 'webp') pesoReferencia = peso;
     }
