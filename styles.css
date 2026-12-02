@@ -915,6 +915,12 @@ img {
         transition: background-color 0.25s ease;
     }
 
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  margin: 0 6px !important;
+}
+
 .solo-lectores {
   position: absolute;
   width: 1px;
