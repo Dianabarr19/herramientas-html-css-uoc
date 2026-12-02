@@ -3,7 +3,7 @@
 :root {
     --color-fondo: #FFFFFF;
     --color-principal:#263D35;
-    --color-secundario:#B65D45;
+    --color-secundario:#A9533C;
     --color-acento: #E7B84B;
     --color-texto: #252525;
     --color-blanco:#F3F4F1;
@@ -218,7 +218,7 @@ html {
     padding: 70px 0;
 }
 
-.hero h1 {
+.hero h2 {
     margin: 0 0 24px;
     color: var(--color-principal);
     font-size: clamp(30px, 4vw, 48px);
@@ -350,7 +350,7 @@ img {
 
 .platillos-swiper {
     --swiper-pagination-color: var(--color-principal);
-    --swiper-pagination-bullet-inactive-color: #A8A8A8;
+    --swiper-pagination-bullet-inactive-color: #767676;
 }
 
 .catalogo-carruseles {
@@ -815,6 +815,24 @@ img {
     animation-duration: 3.8s;
 }
 
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  margin: 0 6px !important;
+}
+
+.solo-lectores {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 @keyframes mecer {
     from {
         transform: rotate(-6deg);
@@ -914,24 +932,6 @@ img {
     .carrusel-contenedor .swiper-button-next {
         transition: background-color 0.25s ease;
     }
-
-.swiper-pagination-bullet {
-  width: 12px;
-  height: 12px;
-  margin: 0 6px !important;
-}
-
-.solo-lectores {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
 
     @keyframes aparecer-subiendo {
         from {
