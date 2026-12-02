@@ -915,6 +915,18 @@ img {
         transition: background-color 0.25s ease;
     }
 
+.solo-lectores {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
     @keyframes aparecer-subiendo {
         from {
             opacity: 0;
